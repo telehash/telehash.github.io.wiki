@@ -24,7 +24,7 @@ This use case describes an IoT system that connects devices at a users location 
 ## Participants
 The use case involves the following participants.
 
-- ControlApp (UI) : This is the main interface for the user. He is able to control all his devices. The ControlApp has it's own hashname and is under the control of the user.
+- ControlApp (UI) : This is the main interface for the user. He is able to control all his devices. The ControlApp has it's own hashname and is under the control of the user and runs on his smartphone.
 - Global Router : This is a "global" router that is well known to all participants. ControlApps will connect to this router to find associated devices. Given by their URI.
 - Local Router : The local router is installed at the users location and is responsible for connecting the local 802.15.4 network to the internet. It has a path to the global router via TCP and acts as default router for all locale 802.15.4 devices.
 - Device X : Devices are small low power micro-controllers that are able to receive commands from the ControlApp and also send data back to the ControlApp. Devices are in sleep mode some of the time and are only periodically able to receive data.
